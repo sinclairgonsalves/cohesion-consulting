@@ -1,7 +1,6 @@
 import React from 'react';
 import { Star, Quote } from 'lucide-react';
 
-
 // ---------------------------------------------------------------------------
 // REAL CLIENT TESTIMONIALS — provided by the owner, Nov 24, 2026.
 // Quotes are rewritten for clarity from the clients' own words; names and
@@ -26,7 +25,6 @@ const TESTIMONIALS = [
   },
 ];
 
-
 export const TestimonialsSection: React.FC = () => {
   return (
     <section id="testimonials" className="py-20 md:py-28 bg-[#09090b] border-b border-white/10">
@@ -39,7 +37,6 @@ export const TestimonialsSection: React.FC = () => {
             What local business owners say about working with us
           </h2>
         </div>
-
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {TESTIMONIALS.map((t) => (
@@ -54,3 +51,32 @@ export const TestimonialsSection: React.FC = () => {
                 ))}
               </div>
               <blockquote className="text-sm text-zinc-300 leading-relaxed font-sans flex-1">
+                &ldquo;{t.quote}&rdquo;
+              </blockquote>
+              <figcaption className="mt-5 pt-4 border-t border-white/5 text-xs text-zinc-400 font-mono">
+                {t.attribution}
+              </figcaption>
+            </figure>
+          ))}
+
+          {/* Sixth slot: invitation to become the next story */}
+          <div className="p-6 rounded-2xl bg-white text-black flex flex-col justify-between">
+            <div>
+              <h3 className="text-lg font-bold font-display mb-2">Your company could be next</h3>
+              <p className="text-sm text-zinc-700 leading-relaxed font-sans">
+                Book a free ads audit and find out what your Google Ads and Local Services
+                Ads should be doing for you.
+              </p>
+            </div>
+            <a
+              href="#contact"
+              className="mt-5 px-5 py-3 text-xs font-semibold text-white bg-black hover:bg-zinc-800 rounded-xl transition-all self-start"
+            >
+              Book a Free Ads Audit
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
